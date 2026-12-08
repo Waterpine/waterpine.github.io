@@ -1,0 +1,23 @@
+---
+layout: blog
+---
+<article>
+  <header class="post-header">
+    <h1>{{ page.title | escape }}</h1>
+    {% assign authors = page.authors | join: ', ' | default: 'Song Bian' %}
+    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time> &middot; {{ authors | escape }}</p>
+    {% if page.tags.size > 0 %}
+    <ul class="post-tags" aria-label="Topics">
+      {% for tag in page.tags %}<li>{{ tag | escape }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </header>
+  <details class="post-toc" hidden>
+    <summary>Table of Contents</summary>
+    <nav aria-label="Table of contents"></nav>
+  </details>
+  {% capture image_prefix %}src="{{ '/pic/' | relative_url }}{% endcapture %}
+  <div class="post-content">{{ content | replace: 'src="../pic/', image_prefix }}</div>
+</article>
+<p class="back-link"><a href="{{ '/blogs/' | relative_url }}"><span aria-hidden="true">&larr; </span>Back to all posts</a></p>
+<script src="{{ '/blogs/toc.js' | relative_url }}" defer></script>

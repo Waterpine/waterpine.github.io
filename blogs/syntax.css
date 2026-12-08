@@ -1,0 +1,116 @@
+.post-content .highlight table td { padding: 5px; }
+.post-content .highlight table pre { margin: 0; }
+.post-content .highlight, .post-content .highlight .w {
+  color: #24292f;
+  background-color: #f6f8fa;
+}
+.post-content .highlight .k, .post-content .highlight .kd, .post-content .highlight .kn, .post-content .highlight .kp, .post-content .highlight .kr, .post-content .highlight .kt, .post-content .highlight .kv {
+  color: #cf222e;
+}
+.post-content .highlight .gr {
+  color: #f6f8fa;
+}
+.post-content .highlight .gd {
+  color: #82071e;
+  background-color: #ffebe9;
+}
+.post-content .highlight .nb {
+  color: #953800;
+}
+.post-content .highlight .nc {
+  color: #953800;
+}
+.post-content .highlight .no {
+  color: #953800;
+}
+.post-content .highlight .nn {
+  color: #953800;
+}
+.post-content .highlight .sr {
+  color: #116329;
+}
+.post-content .highlight .na {
+  color: #116329;
+}
+.post-content .highlight .nt {
+  color: #116329;
+}
+.post-content .highlight .gi {
+  color: #116329;
+  background-color: #dafbe1;
+}
+.post-content .highlight .ges {
+  font-weight: bold;
+  font-style: italic;
+}
+.post-content .highlight .kc {
+  color: #0550ae;
+}
+.post-content .highlight .l, .post-content .highlight .ld, .post-content .highlight .m, .post-content .highlight .mb, .post-content .highlight .mf, .post-content .highlight .mh, .post-content .highlight .mi, .post-content .highlight .il, .post-content .highlight .mo, .post-content .highlight .mx {
+  color: #0550ae;
+}
+.post-content .highlight .sb {
+  color: #0550ae;
+}
+.post-content .highlight .bp {
+  color: #0550ae;
+}
+.post-content .highlight .ne {
+  color: #0550ae;
+}
+.post-content .highlight .nl {
+  color: #0550ae;
+}
+.post-content .highlight .py {
+  color: #0550ae;
+}
+.post-content .highlight .nv, .post-content .highlight .vc, .post-content .highlight .vg, .post-content .highlight .vi, .post-content .highlight .vm {
+  color: #0550ae;
+}
+.post-content .highlight .o, .post-content .highlight .ow {
+  color: #0550ae;
+}
+.post-content .highlight .gh {
+  color: #0550ae;
+  font-weight: bold;
+}
+.post-content .highlight .gu {
+  color: #0550ae;
+  font-weight: bold;
+}
+.post-content .highlight .s, .post-content .highlight .sa, .post-content .highlight .sc, .post-content .highlight .dl, .post-content .highlight .sd, .post-content .highlight .s2, .post-content .highlight .se, .post-content .highlight .sh, .post-content .highlight .sx, .post-content .highlight .s1, .post-content .highlight .ss {
+  color: #0a3069;
+}
+.post-content .highlight .nd {
+  color: #8250df;
+}
+.post-content .highlight .nf, .post-content .highlight .fm {
+  color: #8250df;
+}
+.post-content .highlight .err {
+  color: #f6f8fa;
+  background-color: #82071e;
+}
+.post-content .highlight .c, .post-content .highlight .ch, .post-content .highlight .cd, .post-content .highlight .cm, .post-content .highlight .cp, .post-content .highlight .cpf, .post-content .highlight .c1, .post-content .highlight .cs {
+  color: #6e7781;
+}
+.post-content .highlight .gl {
+  color: #6e7781;
+}
+.post-content .highlight .gt {
+  color: #6e7781;
+}
+.post-content .highlight .ni {
+  color: #24292f;
+}
+.post-content .highlight .si {
+  color: #24292f;
+}
+.post-content .highlight .ge {
+  color: #24292f;
+  font-style: italic;
+}
+.post-content .highlight .gs {
+  color: #24292f;
+  font-weight: bold;
+}

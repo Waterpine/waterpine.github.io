@@ -1,1 +1,8 @@
 theme: jekyll-theme-cayman
+permalink: /blogs/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
