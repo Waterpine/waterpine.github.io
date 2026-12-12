@@ -5,3 +5,6 @@ _site/
 .jekyll-metadata
 .bundle/
 vendor/bundle/
+
+_drafts
+exports
